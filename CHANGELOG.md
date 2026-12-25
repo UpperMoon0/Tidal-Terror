@@ -4,9 +4,7 @@
 
 - Restore seabed placement for shipwrecks and ruined portals throughout Coral Cathedral, the Rim, Inner Wastes, and Outer Wastes. Ground portal foundations and preserve placement across chunk boundaries and reloads.
 - Keep province biomes above sea level so excavated ocean columns do not retain land-biome eligibility for villages and grass.
-- Add native structure and surface-biome regressions. These fixes affect future generation; existing saved structures are not moved.
-- Support alpha, beta, and release CurseForge channels in CI, defaulting to release when unspecified. Publish 0.0.5 as alpha on all five targets.
-- Publish alpha and beta builds as GitHub prereleases without changing stable Latest; mark only release builds stable and Latest.
+- These fixes affect future generation; existing saved structures are not moved.
 
 ## 0.0.4
 
@@ -22,21 +20,19 @@
 
 ## 0.0.3 — 2026-10-06
 
-- Restore Reef Armor trim rendering on Fabric 1.20.1 and 1.21.1, using the shell geometry with vanilla trim UVs; add native trimmable tags and client regressions for every vanilla pattern, armor slot, age and glint state.
+- Restore Reef Armor trim rendering on Fabric 1.20.1 and 1.21.1, using shell geometry with vanilla trim UVs and native trimmable tags.
 
 - Make Coral Cathedral rare through broad seeded patch selection (4.36% of ocean area measured across five seeds), retaining large reef regions.
-- Target natural crab spawn attempts toward submerged sediment instead of random water-column heights, retaining native caps and safety checks; add native spawner regressions across all five runtimes.
-- Fix ray seabed/coral escape clearance and whole-wing navigation shortcuts across all targets; add native obstacle regressions.
-- Include JEI in every port development environment, with client-loading checks and no production dependency.
+- Target natural crab spawn attempts toward submerged sediment instead of random water-column heights, retaining native caps and safety checks.
+- Fix ray seabed/coral escape clearance and whole-wing navigation shortcuts across all targets.
 
-- Fix 26.1.2 Reef Armor's native head/hat hierarchy crash and restore the special spear's hand-centering transform; construct armor models in client regression checks.
+- Fix 26.1.2 Reef Armor's native head/hat hierarchy crash and restore the special spear's hand-centering transform.
 
-- Fix the NeoForge 26.1.2 normal-world generation crash caused by reversed pumpkin/sugar-cane feature ordering; add native Overworld biome-graph regression coverage.
+- Fix the NeoForge 26.1.2 normal-world generation crash caused by reversed pumpkin/sugar-cane feature ordering.
 - Share identical 1.20.1 gameplay/rendering classes, the shark behavior algorithm and modern resources; use authoritative shared equipment tuning without changing balance.
 - Restrict port reef water repair to unfinished generation or saved pending work, preserving player-built drained rooms and bubble elevators on revisit.
 - Added Fabric 1.20.1, Fabric/NeoForge 1.21.1 and NeoForge 26.1.2 ports with shared reef gameplay and unchanged equipment balance.
 - Adapted native entity/chunk persistence, modern enchantments/recipes and 26.1.2 rendering.
-- Added native port gameplay and client-loading checks plus verified five-target release packaging.
 
 ## 0.0.2
 
@@ -51,10 +47,8 @@
 - Added four pieces of Shardback Reef Armor with violet shell plates, cobalt coral growths, ivory supports and slate joints; 15 armor, no toughness and iron durability.
 - Each worn armor piece reduces knockback by 5% while grounded underwater, up to 20%.
 - Added tooth/plate loot alongside seafood, peaceful Shardback molts, iron-and-coral recipes, recipe unlocks and material repairs.
-- Added native equipment gameplay/model checks, exact-face texture tooling and isolated client previews.
 - Revised armor icons to vanilla silhouettes and material icons to their native mob appearance using referenced ImageGen sprites.
 - Added custom blood droplets/plumes with no potion swirls, and spear-only Serration I–III and Hemorrhage I–II enchantments for stronger/longer bleeding.
-- Added optional development-client JEI and native table/anvil/enchanted bleeding regressions.
 - Coral Crusher bites apply base bleeding; held spears point forward in both hands.
 - All five spear enchantment book levels appear beside the spear with level-specific bonus tooltips.
 - Added Fang Arrows: base bleeding on land/water, native bow/crossbow ammunition, four crafted from a Crusher Tooth, stick and feather.
@@ -73,6 +67,5 @@
 - Added four raw seafood drops, four cooked foods, furnace/smoker/campfire recipes, and custom transparent spawn egg artwork.
 - Improved reef boundaries and flooding, removed unwanted reef bubble columns, and adjusted new shipwreck/ruined-portal placement to the seabed.
 - Added deep-water spawning support for dolphins, turtles, and tropical fish in Coral Cathedral, and reduced drowned selection weight there.
-- Added native behavior, navigation, spawning, structure, food, and model regression fixtures, plus documented art workflows and preview tools.
 
 World-generation fixes affect newly generated chunks. Existing terrain and structures are not automatically regenerated or moved.
