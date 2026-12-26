@@ -21,7 +21,7 @@ Source-confirmed defects
   for positive height differences rather than setting swimming vertical input.
 
 References inspected
-D:/Workspaces/Minecraft Projects/MC Mods/MC-Modding-Src/1.20.1/
+<Minecraft 1.20.1 source root>/
   net/minecraft/world/entity/animal/Dolphin.java
     constructor:86-87; goals:167-175; navigation:182-185; travel:351-361
   net/minecraft/world/entity/ai/control/SmoothSwimmingMoveControl.java:37-70

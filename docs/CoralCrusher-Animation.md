@@ -21,7 +21,7 @@ Motion
   and leakage between entities sharing the renderer's model instance.
 
 Decompiled source references
-D:/Workspaces/Minecraft Projects/MC Mods/MC-Modding-Src/1.20.1/
+<Minecraft 1.20.1 source root>/
   net/minecraft/client/model/CodModel.java (tail sine and land frequency)
   net/minecraft/client/model/DolphinModel.java (body pitch and swim motion)
   net/minecraft/client/model/RavagerModel.java (mouth joint animation)
